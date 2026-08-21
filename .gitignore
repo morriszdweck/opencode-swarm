@@ -1,0 +1,25 @@
+# deps
+node_modules/
+dist/
+build/
+
+# os
+.DS_Store
+Thumbs.db
+
+# logs
+*.log
+npm-debug.log*
+
+# env
+.env
+.env.local
+
+# ide
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# opencode cache
+.opencode/cache/

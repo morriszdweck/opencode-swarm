@@ -1,0 +1,41 @@
+{
+  "name": "opencode-swarm",
+  "version": "1.0.0",
+  "description": "OpenCode Swarm — autonomous swarm orchestration for opencode. Decompose, delegate, parallelize.",
+  "type": "module",
+  "bin": {
+    "opencode-swarm": "./bin/cli.js"
+  },
+  "files": [
+    "agents/",
+    "skills/",
+    "install.sh",
+    "uninstall.sh",
+    "opencode.json.example",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "opencode",
+    "ai",
+    "agent",
+    "swarm",
+    "orchestration",
+    "autonomous",
+    "coding-agent",
+    "llm"
+  ],
+  "author": "Morris Dwek <https://github.com/morriszdweck>",
+  "license": "WTFPL",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/morriszdweck/opencode-swarm.git"
+  },
+  "bugs": {
+    "url": "https://github.com/morriszdweck/opencode-swarm/issues"
+  },
+  "homepage": "https://github.com/morriszdweck/opencode-swarm#readme",
+  "engines": {
+    "node": ">=18"
+  }
+}

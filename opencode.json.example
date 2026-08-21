@@ -1,0 +1,10 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "instructions": ["AGENTS.md"],
+  "agent": {
+    "swarm": {
+      "description": "Swarm orchestrator — decomposes tasks and delegates to specialist sub-agents in parallel.",
+      "mode": "primary"
+    }
+  }
+}
