@@ -95,8 +95,8 @@ cp agents/*.md .opencode/agents/
 ### Verify
 
 ```bash
-ls ~/.config/opencode/agents/swarm.md  # should exist
-opencode  # restart — pick "swarm" with Tab or run /swarm
+ls ~/.config/opencode/agents@swarm.md  # should exist
+opencode  # restart — pick "swarm" with Tab or run @swarm
 ```
 
 > Requires [opencode](https://opencode.ai) ≥ 1.18. See [INSTALL.md](./docs/INSTALL.md) for troubleshooting.
@@ -123,13 +123,13 @@ Swarm will automatically:
 ### More prompts that shine
 
 ```text
-/swarm Research the best embedding model for this repo, then implement RAG with a vector store
+@swarm Research the best embedding model for this repo, then implement RAG with a vector store
 
-/swarm Refactor the dashboard: optimizer finds bottlenecks, reviewer fixes bugs, uiux polishes — all in parallel
+@swarm Refactor the dashboard: optimizer finds bottlenecks, reviewer fixes bugs, uiux polishes — all in parallel
 
-/swarm Plan and build a CLI with 5 commands — explore the codebase first, then fan out one builder per command
+@swarm Plan and build a CLI with 5 commands — explore the codebase first, then fan out one builder per command
 
-/swarm The tests are flaky — reviewer root-causes, build fixes, optimizer checks perf, iterate until green
+@swarm The tests are flaky — reviewer root-causes, build fixes, optimizer checks perf, iterate until green
 ```
 
 For tiny single-file edits, use `build` directly — **Swarm is for non-trivial work**.
@@ -196,7 +196,7 @@ See [ARCHITECTURE.md](./docs/ARCHITECTURE.md) for details.
 
 | Agent | File | Role | When Swarm uses it |
 |---|---|---|---|
-| **swarm** | `agents/swarm.md` | 👑 Queen / orchestrator | You pick this — it runs the hive |
+| **swarm** | `agents@swarm.md` | 👑 Queen / orchestrator | You pick this — it runs the hive |
 | **researcher** | `agents/researcher.md` | 🔍 Research | Web/docs/codebase fact-finding |
 | **reviewer** | `agents/reviewer.md` | 🔎 Review & debug | Correctness, edge cases, root-causing bugs |
 | **optimizer** | `agents/optimizer.md` | ⚡ Performance | Hot loops, memory, bundle size, latency |
@@ -215,7 +215,7 @@ All agents are `mode: all` — they can read, edit, run tools, and delegate.
 ### Build a feature end-to-end
 
 ```text
-/swarm Add real-time collaboration to the editor — research CRDT libs (Yjs vs Automerge),
+@swarm Add real-time collaboration to the editor — research CRDT libs (Yjs vs Automerge),
       explore our current editor, plan the integration, build in parallel (doc model,
       sync layer, presence cursors), then reviewer + optimizer verify
 ```
@@ -223,14 +223,14 @@ All agents are `mode: all` — they can read, edit, run tools, and delegate.
 ### Research → Build pipeline
 
 ```text
-/swarm What's the best way to add vector search to this repo? Research options,
+@swarm What's the best way to add vector search to this repo? Research options,
       compare pgvector vs Qdrant vs Chroma, then implement the winner with tests
 ```
 
 ### Parallel refactor
 
 ```text
-/swarm This codebase is slow and has 12 open TODOs — optimizer profiles, reviewer audits
+@swarm This codebase is slow and has 12 open TODOs — optimizer profiles, reviewer audits
       for bugs, build fixes them — all in parallel waves, iterate until lint + tests pass
 ```
 
@@ -256,7 +256,7 @@ Optional — pin the swarm model or permissions:
 }
 ```
 
-Per-project override: put the same file at `.opencode/opencode.json` or agent files at `.opencode/agents/swarm.md`.
+Per-project override: put the same file at `.opencode/opencode.json` or agent files at `.opencode/agents@swarm.md`.
 
 See [USAGE.md](./docs/USAGE.md).
 
