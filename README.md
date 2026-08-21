@@ -108,7 +108,7 @@ opencode  # restart — pick "swarm" with Tab or run /swarm
 Inside **opencode**, select the `swarm` agent (Tab) or run:
 
 ```text
-/swarm Build a markdown todo app with auth, persistence, and tests — research libs first, parallelize components
+@swarm Build a markdown todo app with auth, persistence, and tests — research libs first, parallelize components
 ```
 
 Swarm will automatically:
